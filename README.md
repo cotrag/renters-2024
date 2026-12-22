@@ -1,6 +1,6 @@
 # Renters, homeowners, and home prices in the 2020 and 2024 vote
 
-Code for a blog post on [cotrag.github.io](https://cotrag.github.io). It asks two questions. Did renters shift away from Democrats more than homeowners did between 2020 and 2024? Was the shift larger in counties where home prices rose fastest?
+Code for the blog post ["Renters moved right in 2024, but not where home prices rose most"](https://cotrag.github.io/posts/2026/12/renters-2024/). It asks two questions. Did renters shift away from Democrats more than homeowners did between 2020 and 2024? Was the shift larger in counties where home prices rose fastest?
 
 The design is descriptive. It does not identify the effect of housing tenure or home prices on vote choice.
 
