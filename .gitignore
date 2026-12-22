@@ -1,0 +1,17 @@
+# R and system files
+.Rproj.user/
+.Rhistory
+.RData
+.Renviron
+.DS_Store
+
+# Data and fitted models: rebuilt by run_all.R (CES files are downloaded by hand)
+data/
+output/models/
+
+# Tables from an earlier specification
+output/tables/*_noage.csv
+
+# Post drafts and their rendered files
+post_draft*
+/figures/
